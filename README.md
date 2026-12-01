@@ -28,6 +28,8 @@ A curated list of the best open-source Affordable Care Act (ACA) compliance tool
 
 - [SaaS / Hosted Platforms](#saas--hosted-platforms)
 
+  - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
 - [Contributing](#contributing)
 
 - [License](#license)
@@ -113,6 +115,10 @@ A curated list of the best open-source Affordable Care Act (ACA) compliance tool
 
 
 ## SaaS / Hosted Platforms
+
+### Sector Overview & Market Dynamics
+
+The dedicated ACA compliance software market is estimated at roughly **$299 million** and is projected to grow to **$512 million** over the next decade (~**6.2% CAGR**), operating within the broader **$35B–$40B** enterprise compliance software ecosystem. Rather than a winner-take-all market, the sector is **fragmented**—split across bundled HCM/payroll incumbents (such as ADP, Paycom, Rippling, and Gusto) and specialized regulatory/e-filing vendors (such as Trusaic, Sovos, Tax1099, and BoomTax)—with steady M&A consolidation (e.g., Voya acquiring Benefitfocus/Tango Health and Selerix acquiring SyncStream) as buyers shift toward unified compliance stacks.
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
