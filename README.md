@@ -1,40 +1,21 @@
-# Awesome-ACA-Compliance-Management
+# Awesome ACA Compliance Management [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/ishandutta2007/Awesome-ACA-Compliance-Management/pulls)
 
-# Awesome ACA Compliance Management [![Awesome](https://awesome.re)](https://awesome.re)
+**Curated directory of Affordable Care Act (ACA) compliance software, open-source HRIS & payroll benefits suites, IRS Form 1094-C / 1095-C PDF & IRS AIR XML libraries, healthcare subsidy microsimulation engines, and commercial ACA SaaS platforms with verified starting prices and free-tier limits.** 🌟 *Star this repository if you find it helpful!* 🌟
 
-
-
-Top ACA Compliance Management (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source Affordable Care Act (ACA) compliance tools, HRIS & payroll benefits administration suites, IRS Form 1094-C/1095-C XML & PDF generation libraries, healthcare policy microsimulation models, and commercial SaaS/hosted ACA platforms.
-
-
+Whether you are an engineering team building **IRS AIR (ACA Information Returns) XML e-filing**, an HR/payroll team tracking **Applicable Large Employer (ALE) 50+ full-time equivalent (FTE)** thresholds and **look-back measurement periods**, or evaluating **ACA compliance SaaS pricing** to mitigate **IRS Letter 226J / Employer Shared Responsibility Payment (ESRP)** penalties, this list organizes open-source and hosted solutions in one place.
 
 ## Contents
 
-
-
 - [Open-Source Software](#open-source-software)
-
   - [Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking](#full-featured-hris-erp--payroll-with-benefits--hours-tracking)
-
   - [IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries](#irs-form-1094-c--1095-c-pdf-xml--e-file-libraries)
-
   - [ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines](#aca-eligibility-subsidy--healthcare-policy-simulation-engines)
-
   - [Employee Time & Hours-of-Service Tracking Tools](#employee-time--hours-of-service-tracking-tools)
-
 - [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
   - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-
+- [ACA Compliance Reference & FAQ](#aca-compliance-reference--faq)
 - [Contributing](#contributing)
-
 - [License](#license)
-
-
 
 ---
 
@@ -99,11 +80,7 @@ A curated list of the best open-source Affordable Care Act (ACA) compliance tool
 * [Traggo](https://traggo.net) [![GitHub stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers) - Self-hosted tag-based time tracking server with interactive dashboards for monitoring weekly and monthly hours worked. ([Source Code](https://github.com/traggo/server))
 * [anuko Time Tracker](https://www.anuko.com) [![GitHub stars](https://img.shields.io/github/stars/anuko/timetracker?style=social&color=white)](https://github.com/anuko/timetracker/stargazers) - Open-source web-based time tracking system for monitoring part-time and seasonal employee hours across measurement periods. ([Source Code](https://github.com/anuko/timetracker))
 
-
-
 ---
-
-
 
 ## SaaS / Hosted Platforms
 
@@ -129,26 +106,23 @@ The dedicated ACA compliance software market is estimated at roughly **$299 mill
 | [Integrity Data (ACA Compliance Solution)](https://integrity-data.com) | Comprehensive ACA tracking and reporting suite integrating with Microsoft Dynamics and standalone payroll systems for year-round compliance. | Outsourced ACA filing add-on ~$3.00 PEPM + ~$3.50/form print & mail (annual ERP subscription quoted per FEIN/headcount) | 0-day free trial (no self-serve tier; free initial ALE consultation & Dynamics demo only) | ~$5.0M–$5.5M est. annual revenue (~45–47 employees; private) |
 | [BoomTax](https://boomtax.com) | Cloud tax compliance platform for importing spreadsheet or payroll data to generate, distribute, and e-file Forms 1095-B and 1095-C with TIN matching. | Starts at $49.00 base batch for 1095-B/1095-C; add-ons: $1.99/form print & mail, $0.50/form e-delivery, $0.95/form state e-file | Free forever account setup & CSV/Excel import validation (no credit card; pay only upon IRS filing) | <$5M est. annual revenue (<50 employees; Hamsys, Inc., private) |
 
+---
 
+## ACA Compliance Reference & FAQ
+
+* **Who is an Applicable Large Employer (ALE)?** Under IRC Section 4980H, employers averaging **50 or more full-time employees (including full-time equivalents)** during the prior calendar year must offer Minimum Essential Coverage (MEC) that meets Minimum Value and affordability standards, and file annual ACA returns.
+* **What is the difference between IRS Form 1094-C and Form 1095-C?** **Form 1095-C** is furnished to each full-time employee (and filed with the IRS) detailing monthly health coverage offers (Line 14), employee-share lowest-cost premium (Line 15), and Section 4980H safe-harbor codes (Line 16). **Form 1094-C** is the employer-level transmittal summary accompanying all 1095-C forms.
+* **What are the ACA affordability safe harbors?** Employers can validate coverage affordability using three IRS safe harbors: **W-2 Wages**, **Rate of Pay**, or the **Federal Poverty Level (FPL)** safe harbor.
+* **How does IRS AIR electronic filing work?** Employers filing 10 or more aggregate information returns must transmit Forms 1094-C and 1095-C electronically through the **IRS ACA Information Returns (AIR)** system using schema-validated XML payloads and WS-Security signatures, alongside applicable **state individual mandate** filings (e.g., CA, NJ, MA, RI, DC).
 
 ---
 
-
-
 ## Contributing
-
-
 
 Contributions are welcome! Please feel free to submit a Pull Request to add more open-source HRIS/payroll benefits suites, IRS AIR XML/PDF automation tools, policy simulation engines, or hosted ACA compliance platforms.
 
-
-
 ## License
 
-
-
-[![CC0](https://licensebuttons.net)](https://creativecommons.org)
-
-
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work.
