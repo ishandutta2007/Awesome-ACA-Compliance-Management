@@ -21,6 +21,8 @@ Whether you are an engineering team building **IRS AIR (ACA Information Returns)
   - [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
 - [❓ ACA Compliance Reference & FAQ](#-aca-compliance-reference--faq)
 - [🤝 Contributing](#-contributing)
+- [⭐ Star History](#star-history)
+- [💖 Support](#-support)
 - [📜 License](#-license)
 
 ---
@@ -124,6 +126,22 @@ The dedicated ACA compliance software market is estimated at roughly **$299 mill
 ## 🤝 Contributing
 
 💡 Contributions are welcome! Please feel free to submit a Pull Request to add more open-source HRIS/payroll benefits suites, IRS AIR XML/PDF automation tools, policy simulation engines, or hosted ACA compliance platforms.
+
+## Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-ACA-Compliance-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-ACA-Compliance-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+🙏 **Thank you for exploring Awesome ACA Compliance Management!** Maintaining curated directories, pricing benchmarks, and compliance resources takes ongoing research and community effort.
+
+If this repository helped you or your team:
+- 🌟 **Star** this repository to help others discover it on GitHub
+- 🍴 **Fork** it to customize or contribute new open-source tools and SaaS benchmarks
+- 📣 **Share** it with colleagues, HR/payroll teams, and compliance engineers
+
+☕ You can also support ongoing maintenance and open-source curation by buying me a coffee via GitHub Sponsors:
+
+[![Sponsor on GitHub](https://img.shields.io/badge/Buy%20Me%20a%20Coffee%20%E2%98%95-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ## 📜 License
 
