@@ -2,7 +2,9 @@
   <img src="./assets/banner.svg" alt="Awesome ACA Compliance Management Banner" width="100%" />
 </p>
 
-# Awesome ACA Compliance Management [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/ishandutta2007/Awesome-ACA-Compliance-Management/pulls)
+# Awesome ACA Compliance Management
+
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/ishandutta2007/Awesome-ACA-Compliance-Management/pulls) <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 **Curated directory of Affordable Care Act (ACA) compliance software, open-source HRIS & payroll benefits suites, IRS Form 1094-C / 1095-C PDF & IRS AIR XML libraries, healthcare subsidy microsimulation engines, and commercial ACA SaaS platforms with verified starting prices and free-tier limits.** 🌟 *Star this repository if you find it helpful!* 🌟
 
