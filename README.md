@@ -8,26 +8,24 @@
 
 Whether you are an engineering team building **IRS AIR (ACA Information Returns) XML e-filing**, an HR/payroll team tracking **Applicable Large Employer (ALE) 50+ full-time equivalent (FTE)** thresholds and **look-back measurement periods**, or evaluating **ACA compliance SaaS pricing** to mitigate **IRS Letter 226J / Employer Shared Responsibility Payment (ESRP)** penalties, this list organizes open-source and hosted solutions in one place.
 
-## Contents
+## 📑 Contents
 
-- [Open-Source Software](#open-source-software)
-  - [Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking](#full-featured-hris-erp--payroll-with-benefits--hours-tracking)
-  - [IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries](#irs-form-1094-c--1095-c-pdf-xml--e-file-libraries)
-  - [ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines](#aca-eligibility-subsidy--healthcare-policy-simulation-engines)
-  - [Employee Time & Hours-of-Service Tracking Tools](#employee-time--hours-of-service-tracking-tools)
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-  - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [ACA Compliance Reference & FAQ](#aca-compliance-reference--faq)
-- [Contributing](#contributing)
-- [License](#license)
+- [🛠️ Open-Source Software](#-open-source-software)
+  - [👥 Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking](#-full-featured-hris-erp--payroll-with-benefits--hours-tracking)
+  - [📄 IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries](#-irs-form-1094-c--1095-c-pdf-xml--e-file-libraries)
+  - [🏥 ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines](#-aca-eligibility-subsidy--healthcare-policy-simulation-engines)
+  - [⏱️ Employee Time & Hours-of-Service Tracking Tools](#-employee-time--hours-of-service-tracking-tools)
+- [☁️ SaaS / Hosted Platforms](#-saas--hosted-platforms)
+  - [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [❓ ACA Compliance Reference & FAQ](#-aca-compliance-reference--faq)
+- [🤝 Contributing](#-contributing)
+- [📜 License](#-license)
 
 ---
 
+## 🛠️ Open-Source Software
 
-
-## Open-Source Software
-
-### Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking
+### 👥 Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking
 
 * [Odoo HR & Payroll](https://www.odoo.com) [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) - Modular open-source ERP and HR suite supporting employee full-time/part-time status tracking, healthcare benefit deductions, and payroll reporting. ([Source Code](https://github.com/odoo/odoo))
 * [ERPNext](https://erpnext.com) [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) - Open-source ERP platform with built-in payroll, employee benefit structures, timesheets, and tax compliance workflows. ([Source Code](https://github.com/frappe/erpnext))
@@ -42,7 +40,7 @@ Whether you are an engineering team building **IRS AIR (ACA Information Returns)
 * [Sentrifugo](http://www.sentrifugo.com) [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers) - Free and open-source human resource management system with employee self-service, benefits administration, and workforce analytics. ([Source Code](https://github.com/sapplica/sentrifugo))
 * [MintHCM](https://minthcm.org) [![GitHub stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers) - Open-source Human Capital Management platform supporting employee lifecycle records, time tracking, and benefits workflows. ([Source Code](https://github.com/minthcm/minthcm))
 
-### IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries
+### 📄 IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries
 
 * [Stirling-PDF](https://www.stirlingpdf.com) [![GitHub stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers) - Self-hosted open-source PDF manipulation suite for batch splitting, merging, watermarking, and securing Form 1095-C recipient packets. ([Source Code](https://github.com/Stirling-Tools/Stirling-PDF))
 * [DocuSeal](https://www.docuseal.com) [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers) - Open-source document signing and fillable PDF form platform for collecting employee Form 1095-C electronic delivery consent. ([Source Code](https://github.com/docusealco/docuseal))
@@ -61,7 +59,7 @@ Whether you are an engineering team building **IRS AIR (ACA Information Returns)
 * [pdftk](https://gitlab.com/pdftk-java/pdftk) [![GitLab stars](https://img.shields.io/gitlab/stars/pdftk-java%2Fpdftk?style=social&color=white)](https://gitlab.com/pdftk-java/pdftk/-/starrers) - Command-line utility for merging FDF/XFDF employee coverage data directly into official IRS ACA PDF forms for employee furnishing. ([Source Code](https://gitlab.com/pdftk-java/pdftk))
 * [ReportLab](https://www.reportlab.com) [![GitHub stars](https://img.shields.io/github/stars/Distrotech/reportlab?style=social&color=white)](https://github.com/Distrotech/reportlab/stargazers) - Open-source Python library for generating batch employee health coverage statements and printable 1095-C recipient copies. ([Source Code](https://github.com/Distrotech/reportlab))
 
-### ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines
+### 🏥 ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines
 
 * [py1040](https://github.com/b-k/py1040) [![GitHub stars](https://img.shields.io/github/stars/b-k/py1040?style=social&color=white)](https://github.com/b-k/py1040/stargazers) - Open-source U.S. federal individual income tax calculator useful for modeling W-2 household income inputs alongside ACA affordability safe harbors. ([Source Code](https://github.com/b-k/py1040))
 * [Tax-Calculator](https://taxcalc.pslmodels.org) [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers) - Open-source US federal individual income tax simulation model useful for modeling ACA affordability safe harbors (W-2, Rate of Pay, FPL). ([Source Code](https://github.com/PSLmodels/Tax-Calculator))
@@ -73,7 +71,7 @@ Whether you are an engineering team building **IRS AIR (ACA Information Returns)
 * [USAGov Benefits Eligibility Estimator](https://www.usa.gov/benefit-finder) [![GitHub stars](https://img.shields.io/github/stars/GSA-TTS/usagov-benefits-eligibility?style=social&color=white)](https://github.com/GSA-TTS/usagov-benefits-eligibility/stargazers) - GSA Technology Transformation Services open-source tool helping individuals determine federal healthcare and public benefit eligibility. ([Source Code](https://github.com/GSA-TTS/usagov-benefits-eligibility))
 * [OpenTaxSolver](https://opentaxsolver.sourceforge.net) [![GitHub stars](https://img.shields.io/github/stars/robertdigital/OpenTaxSolver?style=social&color=white)](https://github.com/robertdigital/OpenTaxSolver/stargazers) - Free, open-source program for calculating US Federal tax schedules including ACA health coverage reporting inputs. ([Source Code](https://github.com/robertdigital/OpenTaxSolver))
 
-### Employee Time & Hours-of-Service Tracking Tools
+### ⏱️ Employee Time & Hours-of-Service Tracking Tools
 
 * [ActivityWatch](https://activitywatch.net) [![GitHub stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers) - Privacy-first, cross-platform automated time tracker useful for auditing remote/knowledge-worker hours of service. ([Source Code](https://github.com/ActivityWatch/activitywatch))
 * [OpenProject](https://www.openproject.org) [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers) - Open-source project and workforce management suite with built-in team time logging and monthly hours reporting. ([Source Code](https://github.com/opf/openproject))
@@ -86,9 +84,9 @@ Whether you are an engineering team building **IRS AIR (ACA Information Returns)
 
 ---
 
-## SaaS / Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
-### Sector Overview & Market Dynamics
+### 📊 Sector Overview & Market Dynamics
 
 The dedicated ACA compliance software market is estimated at roughly **$299 million** and is projected to grow to **$512 million** over the next decade (~**6.2% CAGR**), operating within the broader **$35B–$40B** enterprise compliance software ecosystem. Rather than a winner-take-all market, the sector is **fragmented**—split across bundled HCM/payroll incumbents (such as ADP, Paycom, Rippling, and Gusto) and specialized regulatory/e-filing vendors (such as Trusaic, Sovos, Tax1099, and BoomTax)—with steady M&A consolidation (e.g., Voya acquiring Benefitfocus/Tango Health and Selerix acquiring SyncStream) as buyers shift toward unified compliance stacks.
 
@@ -112,20 +110,20 @@ The dedicated ACA compliance software market is estimated at roughly **$299 mill
 
 ---
 
-## ACA Compliance Reference & FAQ
+## ❓ ACA Compliance Reference & FAQ
 
-* **Who is an Applicable Large Employer (ALE)?** Under IRC Section 4980H, employers averaging **50 or more full-time employees (including full-time equivalents)** during the prior calendar year must offer Minimum Essential Coverage (MEC) that meets Minimum Value and affordability standards, and file annual ACA returns.
-* **What is the difference between IRS Form 1094-C and Form 1095-C?** **Form 1095-C** is furnished to each full-time employee (and filed with the IRS) detailing monthly health coverage offers (Line 14), employee-share lowest-cost premium (Line 15), and Section 4980H safe-harbor codes (Line 16). **Form 1094-C** is the employer-level transmittal summary accompanying all 1095-C forms.
-* **What are the ACA affordability safe harbors?** Employers can validate coverage affordability using three IRS safe harbors: **W-2 Wages**, **Rate of Pay**, or the **Federal Poverty Level (FPL)** safe harbor.
-* **How does IRS AIR electronic filing work?** Employers filing 10 or more aggregate information returns must transmit Forms 1094-C and 1095-C electronically through the **IRS ACA Information Returns (AIR)** system using schema-validated XML payloads and WS-Security signatures, alongside applicable **state individual mandate** filings (e.g., CA, NJ, MA, RI, DC).
+* 🏢 **Who is an Applicable Large Employer (ALE)?** Under IRC Section 4980H, employers averaging **50 or more full-time employees (including full-time equivalents)** during the prior calendar year must offer Minimum Essential Coverage (MEC) that meets Minimum Value and affordability standards, and file annual ACA returns.
+* 🧾 **What is the difference between IRS Form 1094-C and Form 1095-C?** **Form 1095-C** is furnished to each full-time employee (and filed with the IRS) detailing monthly health coverage offers (Line 14), employee-share lowest-cost premium (Line 15), and Section 4980H safe-harbor codes (Line 16). **Form 1094-C** is the employer-level transmittal summary accompanying all 1095-C forms.
+* 🛡️ **What are the ACA affordability safe harbors?** Employers can validate coverage affordability using three IRS safe harbors: **W-2 Wages**, **Rate of Pay**, or the **Federal Poverty Level (FPL)** safe harbor.
+* 📡 **How does IRS AIR electronic filing work?** Employers filing 10 or more aggregate information returns must transmit Forms 1094-C and 1095-C electronically through the **IRS ACA Information Returns (AIR)** system using schema-validated XML payloads and WS-Security signatures, alongside applicable **state individual mandate** filings (e.g., CA, NJ, MA, RI, DC).
 
 ---
 
-## Contributing
+## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request to add more open-source HRIS/payroll benefits suites, IRS AIR XML/PDF automation tools, policy simulation engines, or hosted ACA compliance platforms.
+💡 Contributions are welcome! Please feel free to submit a Pull Request to add more open-source HRIS/payroll benefits suites, IRS AIR XML/PDF automation tools, policy simulation engines, or hosted ACA compliance platforms.
 
-## License
+## 📜 License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
